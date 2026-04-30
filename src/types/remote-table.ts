@@ -11,9 +11,7 @@ export type RemoteTableResponse<T> = {
 };
 
 export type TableFeatures = {
-  /** Enables rendering the search input + sends `q` to API. */
   search?: { enabled: boolean; placeholder?: string };
-  /** Enables pagination UI + sends page/pageSize to API. */
   pagination?: { enabled: boolean; pageSizes?: number[] };
 };
 
